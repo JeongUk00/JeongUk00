@@ -234,4 +234,4 @@ Agent는 여러 개를 붙인다고 좋아지는 게 아니라, 각 Agent의 책
 
 > 데이터에서 인사이트를 찾고, 그 인사이트가 실제로 쓰이는 형태까지 만들고 싶습니다.
 
-![Programmers Badge](https://raw.githubusercontent.com/JeongUk00/Programmers_Badge_Generator/main/result/result.svg)<img width="736" height="912" alt="취업사진" src="https://github.com/user-attachments/assets/72e65ba4-2add-4570-8000-e51c45416d7f" />
+![Programmers Badge](https://raw.githubusercontent.com/JeongUk00/Programmers_Badge_Generator/main/result/result.svg)
