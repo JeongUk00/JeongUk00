@@ -1,7 +1,7 @@
 # 김정욱 | JeongUk Kim
 
 <div align="center">
-  <img src="[https://github.com/user-attachments/assets/de0f2004-304e-4cca-8950-eedfea8b5e90](https://github.com/user-attachments/assets/af582244-35ea-4150-98f5-5f6163ff3a66)" width="160" alt="JeongUk Kim profile" />
+    <img src="https://github.com/user-attachments/assets/72e65ba4-2add-4570-8000-e51c45416d7f" width="160" alt="JeongUk Kim profile" />
 
   <br />
   <br />
