@@ -9,7 +9,6 @@
   <strong>데이터에서 문제의 원인을 찾고, AI로 실제로 쓰이는 흐름까지 만드는 개발자</strong>
 
   <br />
-  <br />
 
   <a href="mailto:jeongwook0826@gmail.com">Email</a> ·
   <a href="https://jwkim0826.tistory.com/">Blog</a> ·
